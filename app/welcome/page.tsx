@@ -1,5 +1,5 @@
 'use client';
-import Model from '@/components/model/page';
+
 import { Button } from 'antd';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
