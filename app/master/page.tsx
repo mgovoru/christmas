@@ -33,7 +33,10 @@ export default function Master() {
       }
     }
   }, []);
-  const movePresents = () => { router.push('/presents') };
+
+  const moveLetter = () => {
+    router.push('letter');
+  };
 
   return (
     <>
@@ -44,7 +47,7 @@ export default function Master() {
         loop
         playsInline
         preload='metadata'
-        src='/Elves_Presents.mp4'
+        src='/rudolph.mp4'
         style={{
           position: 'fixed',
           top: 0,
@@ -67,9 +70,9 @@ export default function Master() {
             position: 'absolute',
             bottom: '200px',
           }}
-          onClick={ movePresents}
+          onClick={moveLetter}
         >
-          Смотри, что тебе приготовили эльфы!
+          Письмо от Санты!
         </Button>
       </div>
     </>

@@ -73,7 +73,7 @@ export default function Welcome() {
       )}
 
       <div className='flex items-center justify-center flex-col gap-8'>
-        {' '}
+        {/* {' '}
         <Model />
         <p
           style={{
@@ -83,7 +83,7 @@ export default function Welcome() {
           }}
         >
           Санта вращается касанием
-        </p>
+        </p> */}
         <Button
           type='primary'
           style={{
@@ -95,7 +95,7 @@ export default function Welcome() {
           }}
           onClick={movePage}
         >
-          <p>Нажимай на кнопку, чтобы увидеть куда прилетит Санта </p>
+          <p>Нажимай на кнопку </p>
         </Button>
       </div>
     </>

@@ -113,10 +113,6 @@ export default function Home() {
           <div>
             <div style={{ fontSize: '60px', marginBottom: '20px' }}>📱</div>
             <p>Кристина, пожалуйста, поверните телефончик</p>
-            <p style={{ marginTop: '10px', opacity: 0.7 }}>
-              для лучшего просмотра. И если картинка не оживает, касайся экрана!
-              Тогда сразу же всё оживёт!
-            </p>
             <p style={{ marginTop: '20px', fontSize: '14px', opacity: 0.5 }}>
               Через несколько секунд откроется автоматически...
             </p>
@@ -125,7 +121,7 @@ export default function Home() {
       )}
 
       {/* Основной контент — форма */}
-      <div className='flex items-center justify-center min-h-screen'>
+      <div className='flex min-h-screen'>
         <FormLogin />
       </div>
     </>
